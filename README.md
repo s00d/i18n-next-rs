@@ -4,7 +4,7 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/s00d/i18n-next-rs/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/s00d/i18n-next-rs/actions/workflows/ci.yml)
 [![GitHub issues](https://img.shields.io/github/issues/s00d/i18n-next-rs?style=for-the-badge)](https://github.com/s00d/i18n-next-rs/issues)
 [![GitHub stars](https://img.shields.io/github/stars/s00d/i18n-next-rs?style=for-the-badge)](https://github.com/s00d/i18n-next-rs/stargazers)
-[![Donate](https://img.shields.io/badge/Donate-Donationalerts-ff4081?style=for-the-badge)](https://www.donationalerts.com/r/s00d88)
+[![Donate](https://img.shields.io/badge/Donate-DALink-ff4081?style=for-the-badge)](https://dalink.to/s00d88)
 
 # i18n-next
 
